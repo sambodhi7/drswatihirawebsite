@@ -124,6 +124,12 @@
   }
 }
 
+/* Smooth scrolling for in-page navigation and offset for fixed navbar */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem; /* adjust if your navbar height changes */
+}
+
 .gradient-text {
   background: linear-gradient(135deg, #3b82f6 0%, #10b981 100%);
   -webkit-background-clip: text;
