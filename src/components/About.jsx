@@ -4,7 +4,7 @@ import { motion } from 'framer-motion'
 import { containerVariant, slideInVariant, fadeUpVariant } from '../lib/animation'
 import Education from './Education'
 import ExperienceSection from './ExperienceSection'
-// import ProfessionalFocus from './ProfessionalFocus' // You can remove this if replacing
+
 import { 
   Code2, Database, Cpu, Terminal, GitBranch, Sparkles, Layers, 
   Award, Globe2, BookOpenText, Zap
@@ -32,7 +32,7 @@ export default function About() {
     { label: "Research Internships", count: "06" },
   ];
 
-  // NEW DATA: Memberships
+  
   const memberships = [
     { 
       id: "IAENG", 

@@ -7,7 +7,7 @@ import { containerVariant, fadeUpVariant, popVariant } from '../lib/animation';
 const Hero = () => {
   return (
     <motion.section 
-      className="w-full flex flex-col items-center justify-center  px-6 text-center mt-29"
+      className="w-full flex flex-col items-center justify-center  px-6 text-center pt-29 pb-10"
       variants={containerVariant}
       initial="hidden"
       animate="visible"
