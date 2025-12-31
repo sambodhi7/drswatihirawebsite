@@ -7,6 +7,16 @@ import { containerVariant, slideInVariant, fadeUpVariant } from '../lib/animatio
 
 const projectsData = [
   {
+    title: "Travel with Brains",
+    area: ["Health", "Elderly Care"],
+    description: "A platform for elderly individuals to strengthen physical and mental well-being via tailored games. Includes 'Know Your Companion' for safety and social connection.",
+    status: "Deployed",
+    details: "Runner-up in SIH 2023.",
+    link: "https://travel-with-brains.vercel.app/",
+    type: "image",
+    image: "/3.gif" 
+  },
+  {
     title: "Coal Quality Exploration",
     area: ["Hyperspectral Imaging", "Deep Learning", "Smart Mining"],
     description: "A cloud-based system developed for real-time prediction of coal quality using hyperspectral imaging. Funded by the Ministry of Coal (₹103 Lakhs), supporting rapid, non-destructive analysis.",
@@ -58,16 +68,7 @@ const projectsData = [
     type: "image",
     image: null
   },
-  {
-    title: "Travel with Brains",
-    area: ["Health", "Elderly Care"],
-    description: "A platform for elderly individuals to strengthen physical and mental well-being via tailored games. Includes 'Know Your Companion' for safety and social connection.",
-    status: "Deployed",
-    details: "Runner-up in SIH 2023.",
-    link: "https://travel-with-brains.vercel.app/",
-    type: "image",
-    image: "/3.gif" 
-  },
+  
   {
     title: "Remotely Enabled Comm. System",
     area: ["Smart Agriculture", "IoT"],
