@@ -1,6 +1,6 @@
 "use client";
 import React from 'react';
-import { Mail, Phone } from 'lucide-react'; // Optional: using lucide-react for the icons
+import { Mail, Phone } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { containerVariant, fadeUpVariant, popVariant } from '../lib/animation';
 
